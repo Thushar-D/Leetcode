@@ -36,6 +36,7 @@
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Thushar-D/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Thushar-D/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Thushar-D/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [3028-ant-on-the-boundary](https://github.com/Thushar-D/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Two Pointers
 |  |
 | ------- |
@@ -139,11 +140,13 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Thushar-D/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Thushar-D/Leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Thushar-D/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
+| [3028-ant-on-the-boundary](https://github.com/Thushar-D/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Thushar-D/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Thushar-D/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [3028-ant-on-the-boundary](https://github.com/Thushar-D/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Union-Find
 |  |
 | ------- |
